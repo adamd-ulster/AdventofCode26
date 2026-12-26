@@ -1,5 +1,5 @@
 numbers_dict = {}
-with open(r"/Users/adam/Documents/Advent of Code 26/input1.txt", "r") as file:
+with open(r"Advent of Code 26/input1.txt", "r") as file:
    for line in file:
        num = int(line.strip())
        numbers_dict[num] = numbers_dict.get(num, 0) + 1
