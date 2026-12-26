@@ -13,7 +13,7 @@ def calculate_distance(color_list, filepath):
     print(f"total_distance: {total_distance}")
 
 def main():
-    calculate_distance(roygbv, r"/Users/adam/Documents/Advent of Code 26/input2.txt")
+    calculate_distance(roygbv, r"Advent of Code 26/input2.txt")
 
 if __name__ == '__main__':
     main()
